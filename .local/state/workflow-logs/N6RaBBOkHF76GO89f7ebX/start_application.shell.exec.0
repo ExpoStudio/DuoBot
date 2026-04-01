@@ -1,0 +1,11 @@
+/home/runner/workspace/node_modules/discord.js/src/client/websocket/WebSocketManager.js:133
+    const invalidToken = new DJSError(WSCodes[4004]);
+                         ^
+
+Error [TOKEN_INVALID]: An invalid token was provided.
+    at WebSocketManager.connect [90m(/home/runner/workspace/[39mnode_modules/[4mdiscord.js[24m/src/client/websocket/WebSocketManager.js:133:26[90m)[39m
+    at Client.login [90m(/home/runner/workspace/[39mnode_modules/[4mdiscord.js[24m/src/client/Client.js:223:21[90m)[39m {
+  [[32mSymbol(code)[39m]: [32m'TOKEN_INVALID'[39m
+}
+
+Node.js v20.20.0
